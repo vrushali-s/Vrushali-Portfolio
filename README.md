@@ -1,14 +1,50 @@
-# Vrushali-Portfolio
+# Vrushali Portfolio
 
-This is my personal portfolio website showcasing my skills, certificates, and projects.
+A personal portfolio website showcasing my technical skills, projects, education, and achievements as a Computer Engineering graduate.
 
-## 🛠️ Built With
-* HTML
-* CSS
-* JavaScript
+## 🚀 Live Demo
 
-## 📂 Files Included
-* `index.html` - The main homepage
-* `style.css` - The website styling
-* `script.js` - Interactive elements
-* `KasnetCertificate.pdf` - Professional credential
+[View My Portfolio](https://vrushali-shinde-personal-portfolio.netlify.app/)
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## ✨ Features
+
+- Responsive and modern user interface
+- Introduction and professional profile
+- Technical skills showcase
+- Project portfolio with descriptions
+- Education and achievements sections
+- Contact information and links to professional profiles
+
+## 📂 Project Structure
+
+```text
+Vrushali-Portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+├── pimage1.png
+├── pimage2.png
+├── pimage3.png
+└── README.md
+```
+
+## 👩‍💻 About Me
+
+I am a Computer Engineering graduate interested in software development and continuously learning new technologies.
+
+## 🔗 Connect With Me
+
+- **LinkedIn:** [Vrushali Shinde](https://www.linkedin.com/in/vrushali-s-a33473237/)
+- **GitHub:** [vrushali-s](https://github.com/vrushali-s)
+- **Portfolio:** [Visit Website](https://vrushali-shinde-personal-portfolio.netlify.app/)
+
+---
+
+© 2026 Vrushali Shinde. All Rights Reserved.
